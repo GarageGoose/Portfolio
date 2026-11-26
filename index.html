@@ -1,20 +1,60 @@
-<head>
-    <title>Wonder pets</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <h1 class="q1">Hi, this is our portfolio</h1>
-    <h1 class="q2">Hi, this is our portfolio</h1>
-    <h1 class="q3">Hi, this is our portfolio</h1>
-    <hr color="#fff1">
-    <ul>
-        <li>wow</li>
-        <li>wow</li>
-    </ul>
-    <a href="/wow.html"><button>click me</button></a>
-        <br>
-        <input type="text" placeholder ="username">
-        <br>
-        <input type="password" placeholder ="password">
-</body>
+<html>
+    <head>
+        <style>
+            body {
+                overflow: hidden;
+                margin:0;
+            }
+            .drag {
+                overflow: scroll;
+                resize: both;
+                min-width: 31px;
+                min-height: 31px;
+                max-width:100%;
+                max-height:100%;
+                background-color: white;
+                border: none;
+                opacity: 0.01;
+                position: relative;
+                cursor: move;
+                pointer-events: auto;
+            }
+            #resize {
+                width: 25px;
+                height: 25px;
+                margin-left: -21px;
+                margin-top: -21px;
+                cursor: move;
+                pointer-events: none;
+            }
+            #container {
+                display: inline-grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                grid-column-gap: 0px;
+                grid-row-gap: 0px;
+                pointer-events: none;
+            }
+            #window {
+                width: 100px;
+                height: 100px;
+                background-color: blanchedalmond;
+                resize: both;
+                overflow: auto;
+                z-index: 10;
+                pointer-events: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="container">
+        <div class="drag"></div>
+        <div></div>
+        <div></div>
+        <div id="resize">
+            <div id="window">
+
+            </div>
+        </div>
+    </body>
 </html>
