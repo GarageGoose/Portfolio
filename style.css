@@ -1,0 +1,122 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.drag {
+    overflow: scroll;
+    resize: both;
+    min-width: 31px;
+    min-height: 31px;
+    max-width:100%;
+    max-height:100%;
+    background-color: white;
+    border: none;
+    opacity: 0.01;
+    position: relative;
+    cursor: move;
+    pointer-events: auto;
+}
+#resize {
+    width: 25px;
+    height: 25px;
+    margin-left: -21px;
+    margin-top: -21px;
+    cursor: move;
+    pointer-events: none;
+}
+#container {
+    position: fixed;
+    top: 90px;
+    left: 0;
+    display: inline-grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    pointer-events: none;
+}
+#window {
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: #353e45;
+    border-style: solid;
+    width: 400px;
+    height: 200px;
+    background-color:ghostwhite;
+    resize: both;
+    overflow: auto;
+    z-index: 10;
+    pointer-events: auto;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+}
+.windowTitle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 30px;
+    padding-left: 15px;
+    padding-right: 8px;
+    background-color: #353e45;
+    font-family: sans-serif;
+    color:aliceblue;
+}
+
+.closeButton {
+    width: 14px;
+    height: 14px;
+
+    background-color: #e77e7e;
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+.closeButton:hover {
+    background-color: #ff5555;
+}
+
+.desktop{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}
+.taskbar{
+    border-top: 2px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+    border-color: #353e45;
+    border-style: solid;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    height: 70px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color:ghostwhite;
+    padding-left: 15px;
+}
+#start{
+    width: 50px;
+    height: 50px;
+    background-color: skyblue;
+    border: none;
+    border-radius: 10px;
+    font-size: 40px;
+}
+#start:hover{
+    width: 50px;
+    height: 50px;
+    background-color: #57aecb;
+    border: none;
+    border-radius: 10px;
+    font-size: 40px;
+}
