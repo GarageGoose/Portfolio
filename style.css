@@ -14,11 +14,16 @@ html, body {
     max-height:100%;
     background-color: white;
     border: none;
-    opacity: 0.5;
+    opacity: 0.0001;
     position: relative;
-    cursor: move;
+    cursor:not-allowed;
     pointer-events: auto;
 }
+
+.hidden{
+    display: none;
+}
+
 #resize {
     width: 25px;
     height: 25px;
@@ -51,6 +56,16 @@ html, body {
     z-index: 10;
     pointer-events: auto;
     box-shadow: 0 0px 10px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex: 1;
+    flex-flow: column;
+}
+iframe{
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    min-width: 0;
+    border: none;
 }
 .windowTitle{
     display: flex;
@@ -85,10 +100,38 @@ html, body {
     display: flex;
     align-items: start;
     flex-direction: column;
-    justify-content: space-between;
     height: 100%;
     width: 100%;
 }
+#Spacer{
+    display: flex;
+    flex: 1;
+}
+#StartMenu{
+    width: 400px;
+    height: 200px;
+    background-color: ghostwhite;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#StartMenuHeader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin: 0;
+    padding: 1px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #353e45;
+    color: aliceblue;
+    font-size: 13px;
+}
+
+
+
 .taskbar{
     display: flex;
     align-items: center;
@@ -104,21 +147,21 @@ html, body {
 #start{
     width: 50px;
     height: 50px;
-    background-color: skyblue;
-    border: none;
+    background-color: rgb(240,240,240);
+    border: solid;
+    border-width: 1px;
     border-radius: 10px;
+    border-color:#353e45;
     font-size: 40px;
+    text-align: center;
+    
 }
 #start:hover{
-    width: 50px;
-    height: 50px;
-    background-color: #57aecb;
-    border: none;
-    border-radius: 10px;
-    font-size: 40px;
+    background-color: rgb(200,200,200);
 }
-
-
+#start:active{
+    background-color: rgb(170,170,170);
+}
 #icon{
     font-size: 40px;
     line-height: 0.01;
@@ -150,4 +193,15 @@ html, body {
 #icon2{
     margin-top: -20px;
     text-shadow: 0 0px 4px rgba(0, 0, 0, 0.7);
+}
+
+a{
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+}
+a:hover{
+    color: rgba(255, 255, 255, 0.5);
+}
+a:active{
+    color: rgba(255, 255, 255, 0.2);
 }
