@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Carousel</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #20252b;
+            color: white;
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .window {
+            width: 500px;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #303942;
+        }
+
+        .carousel {
+            display: flex;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+        }
+
+        .carousel::-webkit-scrollbar {
+            display: none;
+        }
+
+        .card {
+            box-sizing: border-box;
+            flex: 0 0 100%;
+            min-width: 100%;
+            height: 250px;
+            padding: 25px;
+            scroll-snap-align: start;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:nth-child(1) { background: #34495e; }
+        .card:nth-child(2) { background: #276749; }
+        .card:nth-child(3) { background: #744210; }
+        .card:nth-child(4) { background: #553c9a; }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .navigation a {
+            text-decoration: none;
+            color: white;
+            background: #ffffff30;
+            padding: 10px 20px;
+            border-radius: 6px;
+        }
+
+        .navigation a:hover {
+            background: #ffffff55;
+        }
+
+        h2 {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="window">
+    <div class="carousel">
+
+        <section class="card" id="card1">
+            <h2>01 - Welcome</h2>
+            <p>This is the first page.</p>
+            <div class="navigation">
+                <a href="#card1">←</a>
+                <a href="#card2">→</a>
+            </div>
+        </section>
+
+        <section class="card" id="card2">
+            <h2>02 - About</h2>
+            <p>This is the second page.</p>
+            <div class="navigation">
+                <a href="#card1">←</a>
+                <a href="#card3">→</a>
+            </div>
+        </section>
+
+        <section class="card" id="card3">
+            <h2>03 - Projects</h2>
+            <p>This is the third page.</p>
+            <div class="navigation">
+                <a href="#card2">←</a>
+                <a href="#card4">→</a>
+            </div>
+        </section>
+
+        <section class="card" id="card4">
+            <h2>04 - Contact</h2>
+            <p>This is the final page.</p>
+            <div class="navigation">
+                <a href="#card3">←</a>
+                <a href="#card4">→</a>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>
