@@ -2,7 +2,7 @@ html, body {
     margin: 0;
     padding: 0;
     width: 100%;
-    height: 100%;
+    height: 100%;        
 }
 
 .drag {
@@ -14,7 +14,7 @@ html, body {
     max-height:100%;
     background-color: white;
     border: none;
-    opacity: 0.01;
+    opacity: 0.5;
     position: relative;
     cursor: move;
     pointer-events: auto;
@@ -79,6 +79,8 @@ html, body {
     background-color: #ff5555;
 }
 
+
+
 .desktop{
     display: flex;
     align-items: start;
@@ -88,20 +90,15 @@ html, body {
     width: 100%;
 }
 .taskbar{
-    border-top: 2px;
-    border-left: 0px;
-    border-right: 0px;
-    border-bottom: 0px;
-    border-color: #353e45;
-    border-style: solid;
     display: flex;
     align-items: center;
     justify-content: flex-start;
     gap: 15px;
-    height: 70px;
+    height: 60px;
     width: 100%;
     box-sizing: border-box;
-    background-color:ghostwhite;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(12px);
     padding-left: 15px;
 }
 #start{
@@ -119,4 +116,38 @@ html, body {
     border: none;
     border-radius: 10px;
     font-size: 40px;
+}
+
+
+#icon{
+    font-size: 40px;
+    line-height: 0.01;
+}
+#app {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 100px;
+    padding: 3px;
+    margin: 10px;
+
+    text-align: center;
+    cursor: pointer;
+
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: whitesmoke;
+}
+
+#app:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+#app:active {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-color: rgba(255, 255, 255, 0.9);
+}
+#icon2{
+    margin-top: -20px;
+    text-shadow: 0 0px 4px rgba(0, 0, 0, 0.7);
 }
