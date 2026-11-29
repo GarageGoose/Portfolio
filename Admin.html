@@ -1,7 +1,8 @@
 <html>
     <head>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="desktop.css">
         <style>
+            /* Wallpaper */
             html, body{
                 background-image: url("./Assets/Admin/Wallpaper.jpg");
                 background-size: cover;                   
@@ -10,6 +11,17 @@
                 background-attachment: fixed;     
             }
 
+            /* Fonts */
+            @font-face {
+                font-family: 'Cabin';
+                src: url(./Assets/Global/Cabin-Regular.ttf);
+            }
+
+            *{
+                font-family: 'Cabin', sans-serif;
+            }
+
+            /* CSS trick, hide apps when button / checkmark is checked */
             #Close-TaskManager:checked ~ .TaskManager{
                 display: none;
             }
@@ -21,17 +33,9 @@
             #Close-VirtualMachine:checked ~ .VirtualMachine{
                 display: none;
             }
+
             #startmenu:checked ~ .desktop .StartMenu1{
                 display: none;
-            }
-
-            @font-face {
-                font-family: 'Cabin';
-                src: url(./Assets/Global/Cabin-Regular.ttf);
-            }
-
-            *{
-                font-family: 'Cabin', sans-serif;
             }
         </style>
     </head>
@@ -53,25 +57,30 @@
             <div class="apps">
                 <!--Desktop apps-->
 
+                <!-- Task Manager app -->
                 <label id="app" for="Open-TaskManager">
                     <p id="icon">📑</p>
                     <br>
                     <p id="icon2">Task Manager</p>
                 </label>
 
+                <!-- Tech Notes app -->
                 <label id="app" for="Open-TechNotes">
-                    <p id="icon">📑</p>
+                    <p id="icon">🗒️</p>
                     <br>
                     <p id="icon2">Tech Notes</p>
                 </label>
 
+                <!-- Virtual Machine app -->
                 <label id="app" for="Open-VirtualMachine">
                     <p id="icon">🖥️</p>
                     <br>
-                    <p id="icon2">Web VM</p>
+                    <p id="icon2">Virtual Machine</p>
                 </label>
 
             </div>
+
+            <!-- Start menu -->
             <div id="Spacer"></div>
             <div id="StartMenu" class="StartMenu1">
                 <div id="StartMenuHeader">
@@ -84,8 +93,9 @@
                     <li><label style="color: gray; line-height: 1px; text-align: left;" id="app" for="Open-VirtualMachine">Web VM</label></li>
                 </ul>
             </div>
+
+            <!-- Taskbar -->
             <div class="taskbar">
-                <!--Taskbar apps-->
                 <label id="start" for="startmenu">👾</label>
             </div>
         </div>

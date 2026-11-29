@@ -42,10 +42,9 @@ a {
 .users{
     display: flex;
     overflow-x: auto;
-    width: 100%;
+    flex:1;
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
-    height: 70%;
     scrollbar-width: none;
 }
 
