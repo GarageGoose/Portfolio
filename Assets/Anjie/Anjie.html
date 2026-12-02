@@ -1,10 +1,10 @@
 <html>
     <head>
-        <link rel="stylesheet" href="desktop.css">
+        <link rel="stylesheet" href="../Global/desktop.css">
         <style>
             /* Wallpaper */
             html, body{
-                background-image: url("./Assets/Duncan/image.png");
+                background-image: url("./Wallpaper.png");
                 background-size: cover;                   
                 background-position: center;              
                 background-repeat: no-repeat;             
@@ -50,6 +50,7 @@
         <input class="hidden" type="radio" name="TaskManager" id="Close-TaskManager" checked>
         <input class="hidden" type="radio" name="TaskManager" id="Open-TaskManager">
 
+        <!-- Portfolio App -->
         <input class="hidden" type="radio" name="TechNotes" id="Close-TechNotes" checked>
         <input class="hidden" type="radio" name="TechNotes" id="Open-TechNotes">
 
@@ -71,11 +72,11 @@
                     <p id="icon2">Task Manager</p>
                 </label>
 
-                <!-- Tech Notes app -->
+                <!-- Portfolio app -->
                 <label id="app" for="Open-TechNotes">
                     <p id="icon">🗒️</p>
                     <br>
-                    <p id="icon2">Hello! (Click here!)</p>
+                    <p id="icon2">Portfolio</p>
                 </label>
 
                 <!-- Virtual Machine app -->
@@ -98,8 +99,8 @@
             <div id="Spacer"></div>
             <div id="StartMenu" class="StartMenu1">
                 <div id="StartMenuHeader">
-                    <h2>Welcome, Duncan! 🤠</h2>
-                    <a href="index.html#5">Logout</a>
+                    <h2>Welcome, Anjie! 🤠</h2>
+                    <a href="../../index.html#1">Logout</a>
                 </div>
                 <ul>
                     <li><label style="color: gray; line-height: 1px; text-align: left;" id="app" for="Open-TaskManager">Task Manager</label></li>
@@ -114,7 +115,7 @@
             </div>
         </div>
 
-        <!-- Tech Notes App -->
+        <!-- Portfolio App -->
         <div id="container" class="TechNotes">
             <div class="drag">
             </div>
@@ -122,10 +123,10 @@
             <div id="resize">
                 <div id="window">
                     <div class="windowTitle">
-                        <p>Duncan's Portfolio</p>
+                        <p>Anjie's Portfolio</p>
                         <label class="closeButton" for="Close-TechNotes"></label>
                     </div>
-                    <iframe src="./Assets/Duncan/Intro/intro.html"></iframe>
+                    <iframe src="./Portfolio.html"></iframe>
                 </div>
             </div> 
         </div>

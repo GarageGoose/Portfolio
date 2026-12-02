@@ -54,7 +54,7 @@ a {
     justify-content: center;
     flex-flow: column;
     flex: 0 0 100%;
-    width: 100%;
+    width: 90%;
     height: 100%;
     scroll-snap-align: start;
     gap: 30px;
@@ -62,7 +62,7 @@ a {
 
 .nav{
     height: 80px;
-    width: 80%;
+    width: 70%;
     display: flex;
     align-items: center;
     justify-content:space-between;
@@ -70,6 +70,7 @@ a {
 
 #profile{
     width: 20%;
+    box-shadow: 0 0px 15px rgba(0, 0, 0, 0.7);
     border-radius: 50%;
 }
 #icon{
@@ -91,8 +92,13 @@ a {
 }
 
 #title{
-    font-size: 300%;
+    font-size: 200%;
     color: aliceblue;
     font-family: 'CabinSB';
     text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+}
+
+.titleDiv{
+    height: 0px;
+    background-color: black;
 }

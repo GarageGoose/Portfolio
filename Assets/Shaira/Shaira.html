@@ -1,0 +1,180 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="../Global/desktop.css">
+        <style>
+            /* Wallpaper */
+            html, body{
+                background-image: url("./wallpaper.jpg");
+                background-size: cover;                   
+                background-position: center;              
+                background-repeat: no-repeat;             
+                background-attachment: fixed;     
+            }
+
+            /* Fonts */
+            @font-face {
+                font-family: 'Cabin';
+                src: url(./Assets/Global/Cabin-Regular.ttf);
+            }
+
+            *{
+                font-family: 'Cabin', sans-serif;
+            }
+
+            /* CSS trick, hide apps when button / checkmark is checked */
+            #Close-TaskManager:checked ~ .TaskManager{
+                display: none;
+            }
+
+            #Close-TechNotes:checked ~ .TechNotes{
+                display: none;
+            }
+
+            #Close-VirtualMachine:checked ~ .VirtualMachine{
+                display: none;
+            }
+
+            #startmenu:checked ~ .desktop .StartMenu1{
+                display: none;
+            }
+
+            #Close-Syntax:checked ~ .Syntax{
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <!--Apps, uses checkbox and a css trick to show and hide certain apps. (no JS po maam hehehhehehe)-->
+        <input class="hidden" type="checkbox" id="startmenu" checked>
+
+        <input class="hidden" type="radio" name="TaskManager" id="Close-TaskManager" checked>
+        <input class="hidden" type="radio" name="TaskManager" id="Open-TaskManager">
+
+        <input class="hidden" type="radio" name="TechNotes" id="Close-TechNotes" checked>
+        <input class="hidden" type="radio" name="TechNotes" id="Open-TechNotes">
+
+        <input class="hidden" type="radio" name="VirtualMachine" id="Close-VirtualMachine" checked>
+        <input class="hidden" type="radio" name="VirtualMachine" id="Open-VirtualMachine">
+
+        <input class="hidden" type="radio" name="Syntax" id="Close-Syntax" checked>
+        <input class="hidden" type="radio" name="Syntax" id="Open-Syntax">
+
+        <!--Desktop and taskbar-->
+        <div class="desktop">
+            <div class="apps">
+                <!--Desktop apps-->
+
+                <!-- Task Manager app -->
+                <label id="app" for="Open-TaskManager">
+                    <p id="icon">📑</p>
+                    <br>
+                    <p id="icon2">Task Manager</p>
+                </label>
+
+                <!-- Tech Notes app -->
+                <label id="app" for="Open-TechNotes">
+                    <p id="icon">🗒️</p>
+                    <br>
+                    <p id="icon2">Hello! (Click here!)</p>
+                </label>
+
+                <!-- Virtual Machine app -->
+                <label id="app" for="Open-VirtualMachine">
+                    <p id="icon">🖥️</p>
+                    <br>
+                    <p id="icon2">Virtual Machine</p>
+                </label>
+
+                <!-- CSS-Syntax PPTX -->
+                <label id="app" for="Open-Syntax">
+                    <p id="icon">📁</p>
+                    <br>
+                    <p id="icon2">CSS-Syntax.pptx</p>
+                </label>
+
+            </div>
+
+            <!-- Start menu -->
+            <div id="Spacer"></div>
+            <div id="StartMenu" class="StartMenu1">
+                <div id="StartMenuHeader">
+                    <h2>Welcome, Shaira! 🤠</h2>
+                    <a href="../../index.html#2">Logout</a>
+                </div>
+                <ul>
+                    <li><label style="color: gray; line-height: 1px; text-align: left;" id="app" for="Open-TaskManager">Task Manager</label></li>
+                    <li><label style="color: gray; line-height: 1px; text-align: left;" id="app" for="Open-TechNotes">Tech Notes</label></li>
+                    <li><label style="color: gray; line-height: 1px; text-align: left;" id="app" for="Open-VirtualMachine">Web VM</label></li>
+                </ul>
+            </div>
+
+            <!-- Taskbar -->
+            <div class="taskbar">
+                <label id="start" for="startmenu">🤠</label>
+            </div>
+        </div>
+
+        <!-- Tech Notes App -->
+        <div id="container" class="TechNotes">
+            <div class="drag">
+            </div>
+            <div></div><div></div>
+            <div id="resize">
+                <div id="window">
+                    <div class="windowTitle">
+                        <p>Shaira's Portfolio</p>
+                        <label class="closeButton" for="Close-TechNotes"></label>
+                    </div>
+                    <iframe src="./Portfolio.html"></iframe>
+                </div>
+            </div> 
+        </div>
+
+        <!-- Task Manager App -->
+        <div id="container" class="TaskManager">
+        <div class="drag">
+        </div>
+        <div></div><div></div>
+            <div id="resize">
+                <div id="window">
+                    <div class="windowTitle">
+                        <p>Task Manager</p>
+                        <label class="closeButton" for="Close-TaskManager"></label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Virutal Machine App -->
+        <div id="container" class="VirtualMachine">
+        <div class="drag">
+        </div>
+        <div></div><div></div>
+            <div id="resize">
+                <div id="window">
+                    <div class="windowTitle">
+                        <p>Virtual Machine</p>
+                        <label class="closeButton" for="Close-VirtualMachine"></label>
+                    </div>
+                    <iframe src="./index.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- CSS-Syntax.pptx -->
+        <div id="container" class="Syntax">
+        <div class="drag">
+        </div>
+        <div></div><div></div>
+            <div id="resize">
+                <div id="window">
+                    <div class="windowTitle">
+                        <p>Powerpoint: CSS-Syntax</p>
+                        <label class="closeButton" for="Close-Syntax"></label>
+                    </div>
+                    <iframe src="./Assets/Admin/CSS-Syntax.pdf"></iframe>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
