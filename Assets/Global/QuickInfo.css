@@ -1,0 +1,38 @@
+body{
+    background-color:antiquewhite;
+    height: 90%;
+}
+
+@font-face {
+    font-family: 'Cabin';
+    src: url(../Global/Cabin-Regular.ttf);
+}
+@font-face {
+    font-family: 'CabinSB';
+    src: url(../Global/Cabin-SemiBold.ttf);
+}
+
+#title{
+    font-family: "CabinSb";
+    font-size: 30px;
+}
+#title-c{
+    font-family: "CabinSb";
+    font-size: 30px;
+    text-align: center;
+}
+
+#sub{
+    font-family: "Cabin";
+    font-size: 20px;
+    text-align: justify;
+}
+#sub-c{
+    font-family: "Cabin";
+    font-size: 20px;
+    text-align: center;
+}
+.main{
+    padding: 15px;
+    box-sizing: border-box;
+}

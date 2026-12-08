@@ -44,6 +44,7 @@ html, body {
     grid-column-gap: 0px;
     grid-row-gap: 0px;
     pointer-events: none;
+    scrollbar-width: none;
 }
 
 /* Floating windows */
@@ -52,7 +53,7 @@ html, body {
     border-width: 1px;
     border-color: #353e45;
     border-style: solid;
-    width: 90vw;
+    width: 60vw;
     height: 80vh;
     background-color:ghostwhite;
     resize: both;
@@ -63,6 +64,7 @@ html, body {
     display: flex;
     flex: 1;
     flex-flow: column;
+    scrollbar-width: none;
 }
 
 .windowTitle{

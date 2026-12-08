@@ -35,7 +35,7 @@ a {
     height: 100%;
     width: 100%;
     box-sizing: border-box;
-    background: rgba(0, 0, 0, 0.2);
+    background: rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(2px);
 }
 
@@ -57,7 +57,7 @@ a {
     width: 90%;
     height: 100%;
     scroll-snap-align: start;
-    gap: 30px;
+    gap: 10px;
 }
 
 .nav{
@@ -83,10 +83,16 @@ a {
     font-family: 'CabinSB';
     text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
 }
+#usernamesub{
+    font-size: 200%;
+    color: rgb(210, 210, 210);
+    font-family: 'Cabin';
+    text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 3px 3px 0 rgba(0, 0, 0, 0.5);
+}
 
 #login{
     font-size: 250%;
-    color: rgb(170,170,170);
+    color:aquamarine;
     font-family: 'Cabin';
     text-shadow: 0 0px 9px rgba(0, 0, 0, 0.7);
 }
@@ -95,6 +101,12 @@ a {
     font-size: 200%;
     color: aliceblue;
     font-family: 'CabinSB';
+    text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+}
+#subtitle{
+    font-size: 150%;
+    color: rgb(200,200,200);
+    font-family: 'Cabin';
     text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
 }
 

@@ -17,6 +17,7 @@
                 src: url(./Assets/Global/Cabin-Regular.ttf);
             }
 
+            /* Applies to everything in the paces, except iframes. */
             *{
                 font-family: 'Cabin', sans-serif;
             }
@@ -31,6 +32,10 @@
             }
 
             #Close-VirtualMachine:checked ~ .VirtualMachine{
+                display: none;
+            }
+
+            #Close-Desc:checked ~ .Desk{
                 display: none;
             }
 
@@ -52,6 +57,9 @@
         <input class="hidden" type="radio" name="VirtualMachine" id="Close-VirtualMachine" checked>
         <input class="hidden" type="radio" name="VirtualMachine" id="Open-VirtualMachine">
 
+        <input class="hidden" type="radio" name="Desc" id="Close-Desc" checked>
+        <input class="hidden" type="radio" name="Desc" id="Open-Desc">
+
         <!--Desktop and taskbar-->
         <div class="desktop">
             <div class="apps">
@@ -59,16 +67,16 @@
 
                 <!-- Task Manager app -->
                 <label id="app" for="Open-TaskManager">
-                    <p id="icon">📑</p>
+                    <p id="icon">🌄</p>
                     <br>
-                    <p id="icon2">Task Manager</p>
+                    <p id="icon2">Image Carousel</p>
                 </label>
 
                 <!-- Tech Notes app -->
                 <label id="app" for="Open-TechNotes">
                     <p id="icon">🗒️</p>
                     <br>
-                    <p id="icon2">Tech Notes</p>
+                    <p id="icon2">Img Carousel Desc</p>
                 </label>
 
                 <!-- Virtual Machine app -->
@@ -76,6 +84,13 @@
                     <p id="icon">🖥️</p>
                     <br>
                     <p id="icon2">Virtual Machine</p>
+                </label>
+
+                <!-- Virtual Machine app -->
+                <label id="app" for="Open-Desc">
+                    <p id="icon">📑</p>
+                    <br>
+                    <p id="icon2">Quick Info</p>
                 </label>
 
             </div>
@@ -108,10 +123,10 @@
             <div id="resize">
                 <div id="window">
                     <div class="windowTitle">
-                        <p>Tech Notes</p>
+                        <p>Img Carousel Pic</p>
                         <label class="closeButton" for="Close-TechNotes"></label>
                     </div>
-                    <p>Helloo!</p>
+                    <iframe src="./InfoImgCarousel.html"></iframe>
                 </div>
             </div> 
         </div>
@@ -124,9 +139,10 @@
             <div id="resize">
                 <div id="window">
                     <div class="windowTitle">
-                        <p>Task Manager</p>
+                        <p>Image Carousel</p>
                         <label class="closeButton" for="Close-TaskManager"></label>
                     </div>
+                    <iframe src="./ImageCarousel.html"></iframe>
                 </div>
             </div>
         </div>
@@ -143,6 +159,22 @@
                         <label class="closeButton" for="Close-VirtualMachine"></label>
                     </div>
                     <iframe src="../../index.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Virutal Machine App -->
+        <div id="container" class="Desk">
+        <div class="drag">
+        </div>
+        <div></div><div></div>
+            <div id="resize">
+                <div id="window">
+                    <div class="windowTitle">
+                        <p>Quick Info</p>
+                        <label class="closeButton" for="Close-Desc"></label>
+                    </div>
+                    <iframe src="./QuickInfo.html"></iframe>
                 </div>
             </div>
         </div>

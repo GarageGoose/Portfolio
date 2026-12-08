@@ -1,0 +1,74 @@
+body{
+    background-color:rgb(20, 20, 20);
+    height: 90%;
+    scrollbar-width: none;
+}
+
+@font-face {
+    font-family: 'Cabin';
+    src: url(../Global/Cabin-Regular.ttf);
+}
+@font-face {
+    font-family: 'CabinSB';
+    src: url(../Global/Cabin-SemiBold.ttf);
+}
+
+.images{
+    display: flex;
+    overflow-x: auto;
+    flex:1;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 1000px;
+}
+.image{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row;
+    flex: 0 0 100%;
+    width: 90%;
+    height: 100%;
+    scroll-snap-align: start;
+    scrollbar-width: none;
+}
+#pic{
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    box-sizing: border-box;
+    object-fit: cover;
+    height: 100vh;
+    width: 80vw;
+}
+#title{
+    position:absolute;
+    margin-top: 90vb;
+    font-family: sans-serif;
+    color: white;
+    text-shadow: 0 0px 5px rgba(0, 0, 0, 0.3), 5px 5px 0 rgba(0, 0, 0, 0.5);
+    font-size: 30px;
+    height: 0;
+}
+.info{
+    box-sizing: border-box;
+    flex: 1;
+    height: 100vh;
+    background-color:cornsilk;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 15px;
+}
+
+#inf-title{
+    font-family: "CabinSB";
+    text-align: center;
+    font-size: 35px;
+}
+
+#inf-sub{
+    font-family: "Cabin";
+    font-family: sans-serif;
+    font-size: 20px;
+}

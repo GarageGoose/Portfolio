@@ -1,0 +1,128 @@
+<html>
+    <head>
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                height: 100%;
+            }
+            @font-face {
+                font-family: 'Cabin';
+                src: url(../Global/Cabin-Regular.ttf);
+            }
+            @font-face {
+                font-family: 'CabinSB';
+                src: url(../Global/Cabin-SemiBold.ttf);
+            }
+            .panels{
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+            }
+            .panel{
+                width: 100vw;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            #spacer{
+                height: 40px;
+            }
+            #subtitle{
+                color:whitesmoke;
+                font-family: "Cabin";
+                font-size: 40px;
+                text-align: center;
+                margin-top: -3px;
+                text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+            }
+            #subtitle2{
+                color:whitesmoke;
+                font-family: "Cabin";
+                font-size: 20px;
+                text-align: center;
+                margin-top: 20px;
+                text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+            }
+            #subtitle3{
+                color:whitesmoke;
+                font-family: "Cabin";
+                font-size: 45px;
+                text-align: justify;
+                margin-top: 20px;
+                text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+            }
+            #title{
+                color:whitesmoke;
+                font-family: "CabinSB";
+                font-size: 80px;
+                text-align: center;
+                margin-top: -20px;
+                text-shadow: 00px 0px 50px #15274b, 5px 5px 0 rgba(0, 0, 0, 0.5);
+            }
+            #title2{
+                color:whitesmoke;
+                font-family: "CabinSB";
+                font-size: 80px;
+                margin-top: -20px;
+                margin-bottom: -5px;
+                text-shadow: 00px 0px 50px #15274b, 5px 5px 0 rgba(0, 0, 0, 0.5);
+            }
+            #imga{
+                margin-top: -40px;
+                border-radius: 20px;
+                border-width: 10px;
+                border-color: #15274b;
+                border-style: solid;
+                box-shadow: 10px 10px 0 rgba(0, 0, 0, 1);
+                width: 80vw;
+                align-self: center;
+            }
+            #imgb{
+                margin-top: -40px;
+                border-radius: 20px;
+                border-width: 10px;
+                border-color: whitesmoke;
+                border-style: solid;
+                box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.3);
+                width: 1000px;
+                align-self: center;
+            }
+            .hsplit{
+                flex: 1;
+                display: flex;
+                flex-direction: row;
+                padding: 30px;
+                padding-top: 100px;
+                padding-bottom: 100px;
+                box-sizing: border-box;
+                gap: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="panels">
+            <div class="panel" style="background-color: #495d76">
+                <div id="spacer"></div>
+                <p id="subtitle">Hello! This is about a person named:</p>
+                <p id="title">DUNCAN JHAY SORIANO</p>
+                <img src="./Duncan3.jpeg" id="imga">
+                <p id="subtitle2">Thats me ^</p>
+            </div>
+            <div class="panel" style="background-color: #15274b">
+                <div class="hsplit">
+                    <div style="display: flex; flex-direction: column; justify-content: center;">
+                        <img src="./Lingayen.png" id="imgb">
+                        <p id="subtitle2">Lingayen Capitol in Pangasinan</p>
+                    </div>
+                    <div>
+                        <p id="title2" >In The Beginning...</p>
+                        <p id="subtitle3">The date was September 22, 2008. It was rainy and dark outside. Despite that, it seems that I couldnt wait to go to the outside world. My mother was hurried to [INSERT HOSPITAL NAME] amidst the gloomy weather. Shortly after, anddd... there I was! I was born in Dagupan, Pangasinan. It was (and still is) a quiet, peaceful City. Shortly after, my family moved to Domalandan West, Pangasinan to raise me there. Unfortunately due to unfortunate happenings, my family made the difficult decision to move to Cavite. Far away from any of my relatives. Fast forward today, that unfortunate circumstance gave me a chance to live in Manila which I am grateful for.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
